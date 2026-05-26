@@ -1,0 +1,85 @@
+﻿@page
+@model Capitulo419798864.Empleados.AgregarEmpleadosModel
+
+@{
+    ViewData["Title"] = "Agregar Empleados";
+}
+
+<style>
+    body {
+        background-color: #f4f6f9;
+        font-family: Arial, sans-serif;
+    }
+
+    .form-container {
+        max-width: 700px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .titulo {
+        text-align: center;
+        color: #0d6efd;
+        margin-bottom: 25px;
+    }
+
+    .form-control {
+        margin-bottom: 15px;
+    }
+
+    .btn-guardar {
+        width: 100%;
+        padding: 10px;
+        font-size: 18px;
+    }
+</style>
+
+<div class="form-container">
+
+    <h1 class="titulo">
+        Ingresar nuevos empleados
+    </h1>
+
+    <form method="post">
+
+        <input class="form-control"
+               type="text"
+               asp-for="Empleado.Nombre"
+               placeholder="Nombre">
+
+        <input class="form-control"
+               type="number"
+               asp-for="Empleado.Edad"
+               placeholder="Edad">
+
+        <input class="form-control"
+               type="email"
+               asp-for="Empleado.Email"
+               placeholder="Email">
+
+        <input class="form-control"
+               type="text"
+               asp-for="Empleado.Direccion"
+               placeholder="Dirección">
+
+        <input class="form-control"
+               type="text"
+               asp-for="Empleado.Telefono"
+               placeholder="Teléfono">
+
+        <input class="form-control"
+               type="text"
+               asp-for="Empleado.Departamento"
+               placeholder="Departamento">
+
+        <button type="submit"
+                class="btn btn-primary btn-guardar">
+            ➕ Cargar Empleado
+        </button>
+
+    </form>
+
+</div>

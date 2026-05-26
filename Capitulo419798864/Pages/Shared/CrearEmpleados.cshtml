@@ -1,0 +1,138 @@
+﻿@page
+@model Capitulo419798864.Pages.Shared.CrearEmpleadosModel
+
+@{
+    ViewData["Title"] = "Crear Empleados";
+}
+
+<style>
+    body {
+        background-color: #f4f6f9;
+        font-family: Arial, sans-serif;
+    }
+
+    .form-container {
+        max-width: 700px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .titulo {
+        text-align: center;
+        color: #0d6efd;
+        margin-bottom: 25px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .btn-crear {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .volver {
+        margin-top: 20px;
+        display: inline-block;
+        text-decoration: none;
+    }
+</style>
+
+<div class="form-container">
+
+    <h1 class="titulo">Crear Empleados</h1>
+
+    <h4>Empleado</h4>
+    <hr />
+
+    <form method="post">
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Nombre" class="control-label"></label>
+
+            <input asp-for="Empleado.Nombre"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Nombre"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Edad" class="control-label"></label>
+
+            <input asp-for="Empleado.Edad"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Edad"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Email" class="control-label"></label>
+
+            <input asp-for="Empleado.Email"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Email"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Direccion" class="control-label"></label>
+
+            <input asp-for="Empleado.Direccion"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Direccion"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Telefono" class="control-label"></label>
+
+            <input asp-for="Empleado.Telefono"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Telefono"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Empleado.Departamento"
+                   class="control-label"></label>
+
+            <input asp-for="Empleado.Departamento"
+                   class="form-control" />
+
+            <span asp-validation-for="Empleado.Departamento"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <input type="submit"
+                   value="Crear Empleado"
+                   class="btn btn-primary btn-crear" />
+        </div>
+
+    </form>
+
+    <div>
+        <a class="volver"
+           asp-page="/Empleados/Index">
+            ⬅ Ir a Empleados
+        </a>
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

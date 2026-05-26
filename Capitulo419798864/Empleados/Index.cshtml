@@ -1,0 +1,83 @@
+﻿@page
+@model Capitulo419798864.Empleados.IndexModel
+
+@{
+    ViewData["Title"] = "Empleados";
+}
+
+<style>
+    body {
+        background-color: #f4f6f9;
+        font-family: Arial, sans-serif;
+    }
+
+    .container-empleados {
+        max-width: 1000px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .titulo {
+        text-align: center;
+        color: #0d6efd;
+        margin-bottom: 25px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    thead {
+        background-color: #0d6efd;
+        color: white;
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+    }
+
+    tbody tr:hover {
+        background-color: #f1f1f1;
+    }
+</style>
+
+<div class="container-empleados">
+
+    <h1 class="titulo">
+        Empleados del sistema
+    </h1>
+
+    <table class="table table-striped mt-3">
+
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Email</th>
+                <th>Departamento</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var empleado in Model.Empleados)
+            {
+                <tr>
+                    <td>@empleado.Nombre</td>
+                    <td>@empleado.Edad</td>
+                    <td>@empleado.Email</td>
+                    <td>@empleado.Departamento</td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>
